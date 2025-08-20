@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Jobportal/static/css/main.3554a88a.css",
+    "main.js": "/Jobportal/static/js/main.3f0b25be.js",
+    "static/js/453.670e15c7.chunk.js": "/Jobportal/static/js/453.670e15c7.chunk.js",
+    "index.html": "/Jobportal/index.html",
+    "main.3554a88a.css.map": "/Jobportal/static/css/main.3554a88a.css.map",
+    "main.3f0b25be.js.map": "/Jobportal/static/js/main.3f0b25be.js.map",
+    "453.670e15c7.chunk.js.map": "/Jobportal/static/js/453.670e15c7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3554a88a.css",
+    "static/js/main.3f0b25be.js"
+  ]
+}
